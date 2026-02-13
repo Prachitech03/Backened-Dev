@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Photo Gallery</title>
+</head>
+<body>
+  <h1>College Gallery</h1>
+
+  <% photos.forEach(function(photo){ %>
+    <img src="/<%= photo %>" width="200" style="margin:10px;">
+  <% }); %>
+
+</body>
+</html>
